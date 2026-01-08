@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>whrnkhir</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="univers">
+        <div class="cadre-central">
+            <h1 class="titre-principal">for my jewish 140kg</h1>
+            <p class="sous-titre" id="message-info">ouvre une lettre brk🙄</p>
+        </div>
+        <div id="zone-lettres"></div>
+    </div>
+
+    <div id="rideau" class="rideau" onclick="fermerLettre()">
+        <div class="papier-lettre" onclick="event.stopPropagation()">
+            <span class="bouton-fermer" onclick="fermerLettre()">&times;</span>
+            <div id="contenu-message"></div>
+            <div class="signature">mwah</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
